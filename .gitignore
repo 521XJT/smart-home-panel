@@ -1,0 +1,11 @@
+smarthome
+smarthome_compat
+smarthome_host
+*.o
+__pycache__/
+*.pyc
+tools/fonts/
+*.otf
+*.ttf
+!docs/
+/frames/
